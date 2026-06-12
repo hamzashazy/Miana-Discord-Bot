@@ -25,6 +25,10 @@ build/
 *.log
 npm-debug.log*
 
+# Test reports
+playwright-report/
+test-results/
+
 # IDEs
 .vscode/
 .idea/
