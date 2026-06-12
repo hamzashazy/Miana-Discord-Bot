@@ -1,0 +1,26 @@
+{
+  "name": "discord-meeting-bot",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/bot",
+    "packages/shared"
+  ],
+  "scripts": {
+    "bot": "npm run dev --workspace=apps/bot",
+    "build:bot": "npm run build --workspace=apps/bot",
+    "deploy-commands": "npm run deploy-commands --workspace=apps/bot",
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:browser": "playwright test --project=chromium",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^1.0.0-dev.1772884937-84b85f4c9",
+    "opusscript": "^0.1.1"
+  }
+}
